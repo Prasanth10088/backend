@@ -34,7 +34,7 @@ pipeline {
                 sh '''
                     docker run -d \
                         --name ${CONTAINER_NAME}-test \
-                        -p 5000:3000 \
+                        -p 5000:2000 \
                         ${IMAGE_NAME}:latest
 
                     sleep 5
@@ -61,7 +61,7 @@ pipeline {
 
                             docker run -d \
                                 --name ${CONTAINER_NAME} \
-                                -p 5000:3000 \
+                                -p 5000:2000 \
                                 ${IMAGE_NAME}:latest
                         '
                     '''
