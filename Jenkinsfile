@@ -7,8 +7,8 @@ pipeline {
 
         BACKEND_HOST = "ubuntu@15.135.219.152"
 
-        GITHUB_CREDENTIALS = "github-ssh"
-        EC2_CREDENTIALS = "jenkins-backend"
+        GITHUB_CREDENTIALS = "jenkins-backend"
+        EC2_CREDENTIALS = "github-ssh"
     }
 
     stages {
