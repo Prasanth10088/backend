@@ -7,7 +7,7 @@ pipeline {
 
         BACKEND_HOST = "ubuntu@15.135.219.152"
 
-        GITHUB_CREDENTIALS = "jenkins-backend"
+        GITHUB_CREDENTIALS = "git-access26"
         EC2_CREDENTIALS = "github-ssh"
     }
 
