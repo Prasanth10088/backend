@@ -7,7 +7,7 @@ pipeline {
 
         BACKEND_HOST = "ubuntu@15.135.219.152"
 
-        //GITHUB_CREDENTIALS = "github-access26"
+        
         EC2_CREDENTIALS = "github-ssh"
     }
 
@@ -16,8 +16,8 @@ pipeline {
         stage('Checkout') {
             steps {
                 git branch: 'main',
-                    //credentialsId: "${GITHUB_CREDENTIALS}",
-                    url: 'git@github.com:kiaq-rajesh/backend.git'
+                    
+                    url: 'https://github.com/Prasanth10088/backend.git'
             }
         }
 
